@@ -392,7 +392,7 @@ function init() {
 
     marking.rotation.x = Math.PI / 2;
     marking.scale.set(1, B / A, 1);
-    marking.position.y = 0.12;
+    marking.position.y = 6.12;
     scene.add(marking);
 
     // Track barriers
@@ -412,7 +412,7 @@ function init() {
                 })
             );
 
-            barrier.position.set(x, 0.4, z);
+            barrier.position.set(x, 6.4, z);
             barrier.rotation.y = Math.atan2(
                 -A * Math.sin(t),
                 B * Math.cos(t)
@@ -583,7 +583,7 @@ function placeCar(car, t, offset) {
 
     const p = getPoint(t, offset);
 
-    car.position.set(p.x, 0, p.z);
+    car.position.set(p.x, 5.85, p.z);
 
     car.rotation.y = Math.atan2(
         p.dx, p.dz
@@ -607,11 +607,11 @@ function updateCamera() {
 
     camera.position.set(
         p.x - tx * 15,
-        9,
+        15,
         p.z - tz * 15
     );
 
-    camera.lookAt(p.x, 1, p.z);
+    camera.lookAt(p.x, 6.85, p.z);
 }
 
 // -----------------------------
@@ -933,7 +933,7 @@ developed using Python, Streamlit and Three.js.
 - Collision detection
 - Restart system
 
-**Developer:** Lathesh
+**Developer:** Luckish
 """)
 
 st.caption("Turbo Track 3D | College Mini Project")
