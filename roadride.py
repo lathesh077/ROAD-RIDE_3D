@@ -1212,7 +1212,7 @@ st.markdown(
 - Traffic, collisions, close-call and overtake bonuses
 - Three difficulty levels, keyboard and touch controls, engine and effect sounds
 
-**Developer:** Luckish
+**Developer:** Lathesh B S
 """
 )
 st.caption("Turbo Track 3D | College Mini Project")
